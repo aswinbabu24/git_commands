@@ -10,3 +10,14 @@
 
 # git add <filename>  >> add the specific file only into staging area
 
+# git commit -m "message" >> add them from staging area into git repository along with a message
+
+# git log 
+
+
+
+# wap to return the length of each word from the text
+
+text = "python is programming language"
+
+{i:len(i) for i in text.split()}
