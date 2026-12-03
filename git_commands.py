@@ -20,4 +20,6 @@
 
 text = "python is programming language"
 
-{i:len(i) for i in text.split()}
+length ={i:len(i) for i in text.split()}
+
+print(length)
